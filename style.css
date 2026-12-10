@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e5e7eb;
+    color: #333;
+    padding: 25px;
+    line-height: 1.5;
+}
+
+.resume {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    min-height: 100vh;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.12);
+}
+
+/* Header */
+
+header {
+    background: #172554;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+header h3 {
+    color: #bfdbfe;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 13px;
+}
+
+/* Two Column Layout */
+
+.content {
+    display: grid;
+    grid-template-columns: 35% 65%;
+}
+
+/* Sidebar */
+
+aside {
+    background: #eff6ff;
+    padding: 25px;
+}
+
+main {
+    padding: 25px;
+}
+
+/* Sections */
+
+section {
+    margin-bottom: 22px;
+}
+
+h2 {
+    font-size: 18px;
+    color: #1d4ed8;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 15px;
+    color: #172554;
+    margin: 8px 0 4px;
+}
+
+p, li {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+ul {
+    padding-left: 18px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 22px 12px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    aside, main {
+        padding: 20px;
+    }
+}
+
+/* PDF / Print */
+
+@media print {
+    @page {
+        size: A4;
+        margin: 8mm;
+    }
+
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .resume {
+        max-width: 100%;
+        box-shadow: none;
+    }
+
+    header, aside, h2 {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    section {
+        break-inside: avoid;
+    }
+}
